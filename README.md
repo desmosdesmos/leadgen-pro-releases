@@ -7,14 +7,14 @@
 **Парсер B2B-клиентов из Яндекс Карт, 2ГИС, Telegram и Instagram* + ферма рассылок для Windows**  
 *Собирайте готовые Excel-базы компаний без сайтов, отбирайте горячих лидов по приоритетности и запускайте безопасные рассылки с едиными Входящими*
 
-[![Release](https://img.shields.io/badge/Release-v3.0.1-10b981?style=for-the-badge)](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0f172a?style=for-the-badge&logo=windows)](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.1_Client.exe)
+[![Release](https://img.shields.io/badge/Release-v3.0.2-10b981?style=for-the-badge)](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0f172a?style=for-the-badge&logo=windows)](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.2_Client.exe)
 [![Price](https://img.shields.io/badge/Цена-500%20₽%2Fмес%20(-37%25)-2563eb?style=for-the-badge)](https://t.me/lidgenadminka_bot?start=buy)
 [![Trial](https://img.shields.io/badge/Тест-30%20мин%20бесплатно-f59e0b?style=for-the-badge)](https://t.me/lidgenadminka_bot?start=trial)
 
 <br />
 
-[**Скачать установщик v3.0.1 (.exe)**](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.1_Client.exe) · [**Тест 30 мин бесплатно**](https://t.me/lidgenadminka_bot?start=trial) · [**Купить полную · 500 ₽**](https://t.me/lidgenadminka_bot?start=buy) · [**Поддержка (@managerdeploy)**](https://t.me/managerdeploy)
+[**Скачать установщик v3.0.2 (.exe)**](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.2_Client.exe) · [**Тест 30 мин бесплатно**](https://t.me/lidgenadminka_bot?start=trial) · [**Купить полную · 500 ₽**](https://t.me/lidgenadminka_bot?start=buy) · [**Поддержка (@managerdeploy)**](https://t.me/managerdeploy)
 
 </div>
 
@@ -88,7 +88,7 @@
 
 ## Быстрый старт (3 шага)
 
-1. **Скачайте и установите** [**LeadGen_Pro_Setup_v3.0.1_Client.exe**](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.1_Client.exe) (Windows 10 / 11, x64).
+1. **Скачайте и установите** [**LeadGen_Pro_Setup_v3.0.2_Client.exe**](https://github.com/desmosdesmos/leadgen-pro-releases/releases/latest/download/LeadGen_Pro_Setup_v3.0.2_Client.exe) (Windows 10 / 11, x64).
 2. **Получите доступ в боте** [**@lidgenadminka_bot**](https://t.me/lidgenadminka_bot) — нажмите **«Получить пробную версию (30 мин бесплатно)»** или выберите тариф.
 3. **Войдите и установите Chromium** — введите логин и пароль (они сохранятся на ПК) и нажмите **«Установить Chromium»** (~1–2 мин, разовая настройка).
 
